@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color:rgba(173, 216, 230, 0.268);
+  display: flex;
+  
+  justify-content: center;
+  padding: 30px;
+}
+
+.container {
+  background:rgba(197, 228, 238, 0.564) ;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 420px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color:midnightblue;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search input {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid midnightblue;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search button {
+  padding: 10px;
+  border: none;
+  background-color:midnightblue;
+  color: #fff;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+#loading {
+  margin: 15px 0;
+  color:midnightblue;
+}
+
+#weather{
+  margin-top: 50px;
+  
+}
+
+h2{
+    color:midnightblue;
+    font-size:medium;
+    margin-bottom: 0px;
+}
+
+.hidden {
+  display: none;
+}
+
+.current-weather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.current-weather img {
+  width: 80px;
+  margin-bottom: 0px;
+}
+.current-weather #temperature{
+margin-top: 0px;
+  color:midnightblue;
+  font-weight: bold;
+}
+
+.forecast {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.forecast-day {
+  background: rgba(173, 220, 210, 0.604);
+  border-radius: 12px;
+  padding: 10px;
+  flex: 1;
+  margin: 0 5px;
+}
+
+.forecast-day img {
+  width: 40px;
+}
+
+.forecast-day p {
+  color:midnightblue;
+}
+.forecast-day p:first-child {
+  color: black;        /* Weekday in black */
+  font-weight: bold;
+}
+#description {
+  text-transform: capitalize;
+  
+}

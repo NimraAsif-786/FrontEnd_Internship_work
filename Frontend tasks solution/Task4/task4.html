@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="task4.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Life, Code & Adventures</h1>
+  </header>
+
+  <!-- Search and Filter Controls -->
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search posts by keyword">
+    <select id="category">
+      <option value="All">All Categories</option>
+      <option value="Tech">Tech</option>
+      <option value="Travel">Travel</option>
+      <option value="Food">Food</option>
+    </select>
+  </div>
+
+
+  <!-- Blog Post Cards -->
+  <div class="container" id="postsContainer"></div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button id="prevBtn"> <i class="fa-solid fa-angles-left"></i> Previous</button>
+    <button id="nextBtn">Next  <i class="fa-solid fa-angles-right"></i></button>
+  </div>
+
+<script src="./task4.js"></script>
+</body>
+</html>

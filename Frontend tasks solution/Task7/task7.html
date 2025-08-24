@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <link rel="stylesheet" href="task7.css">
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fa-solid fa-cloud-sun" style="color:midnightblue"></i> Weather Dashboard</h1>
+
+    <!-- Search Bar -->
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter city name...">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loading" class="hidden">Loading...</div>
+
+    <!-- Weather Results -->
+    <div id="weather" class="hidden">
+      <h2 id="cityName"></h2>
+      <div class="current-weather">
+        <img id="weatherIcon" alt="weather icon">
+        <p id="temperature"></p>
+        <p id="description"></p>
+      </div>
+      <div id="forecast" class="forecast"></div>
+    </div>
+  </div>
+
+  <script src="task7.js"></script>
+</body>
+</html>

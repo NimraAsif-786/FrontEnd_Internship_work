@@ -1,0 +1,129 @@
+body{
+    margin:0;
+    padding:0;
+}
+
+.container{
+   width: 100vw;
+    height:100vh;
+    display: flex;
+    background-color:lavenderblush;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar{
+    margin-top: 0px;
+    width:17%;
+    height:100vh;
+    background-color:rgb(216, 65, 115);
+    position: relative; 
+    transition: width 1s ease;
+    overflow: hidden;
+}
+.header{
+    width:100%; 
+    background-color:rgb(216, 65, 115);
+    border-bottom:3px solid rgba(249, 238, 175, 0.585);
+}
+
+.sidebar-top {
+    display:flex;
+    
+    justify-content:end;
+    align-items: center;
+} 
+
+
+  .lines{
+    color:black;
+    background-color:rgb(245, 196, 213);;
+    
+    font-size: 25px;
+    width:24px;
+    margin: 8px 12px;
+  
+    border-radius: 8px;
+    padding: 5px 13px;
+    cursor: pointer;
+}
+
+#cross{
+    color: lavenderblush;
+    font-size: 30px;
+    width:35px;
+    margin-right: 0px ;
+ 
+    border-radius: 10px;
+    padding:1px;
+    cursor: pointer;
+}
+.sidebar img{
+    margin: 0px 55px;
+    border-radius: 50px;
+    margin-bottom:20px;
+}
+
+.sidebar-links{
+   
+    display:flex;
+    flex-direction: column;
+    margin:2px;
+    
+}
+.sidebar-links a{
+    padding:8px 8px;
+    margin-bottom:2px ;
+
+    color:black;
+    text-decoration: none;
+    font-size: 17px;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.sidebar-links a:hover{
+    background-color:rgb(233, 195, 208);
+    border-radius:8px;
+    color:rgb(214, 32, 93);
+    font-weight:500;
+}
+
+.sidebar-links i{
+    padding-left: 5px;
+    padding-right: 12px;
+}
+
+#logout{
+    background-color:rgb(237, 221, 226);
+    position: absolute; 
+    bottom: 30px;
+    left: 30px;
+    padding: 8px;
+    border-radius: 20px;
+
+  }
+
+#logout i{
+    margin-left:30px;
+    color:red;
+    padding-right: 15px;
+   
+}
+
+#logout a{
+    padding-left:15px;
+    text-decoration: none;
+    color:black;
+    font-size: 17px;
+    font-family:Arial, Helvetica, sans-serif; 
+      
+}
+
+.container.sidebar-closed .sidebar {
+  width:0;
+
+}
+
+
+
